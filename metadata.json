@@ -1,0 +1,7 @@
+{
+  "name": "Rural Voice Load Line",
+  "description": "Voice-first IVR and coordinator platform for rural agricultural logistics matching, backhaul optimization, and audio mini-contracts in English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
